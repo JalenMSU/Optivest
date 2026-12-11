@@ -62,6 +62,52 @@
 
 # 
 
+
+
+\## Dashboard Screenshots
+
+
+
+\### Dashboard Overview
+
+
+
+!\[Optivest Overview](screenshots/overview.png)
+
+
+
+\### Portfolio Optimization
+
+
+
+!\[Portfolio Optimization](screenshots/portfolio\_optimization.png)
+
+
+
+\### Monte Carlo Risk Forecasting
+
+
+
+!\[Risk Forecasting](screenshots/risk\_forecasting.png)
+
+
+
+\### AI Financial Sentiment Analysis
+
+
+
+!\[Financial Sentiment](screenshots/financial\_sentiment.png)
+
+
+
+\### Backtesting and Validation
+
+
+
+!\[Backtesting and Validation](screenshots/backtesting.png)
+
+
+
 # \## Technology Stack
 
 # 
@@ -439,6 +485,4 @@
 # 
 
 # Optivest is intended for educational and research purposes only. It does not provide personalized financial advice or guarantee investment performance.
-
-
 
